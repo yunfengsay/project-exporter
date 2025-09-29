@@ -1,0 +1,27 @@
+{
+  "name": "project-files-exporter",
+  "version": "0.1.2",
+  "type": "module",
+  "description": "基于 gitignore 过滤的项目源文件导出工具",
+  "main": "dist/index.js",
+  "bin": {
+    "project-files-export": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "export": "node dist/index.js export"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "ignore": "^5.3.1",
+    "typescript": "^5.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0"
+  },
+  "files": [
+    "src",
+    "dist"
+  ],
+  "packageManager": "pnpm@10.16.1+sha512.0e155aa2629db8672b49e8475da6226aa4bdea85fdcdfdc15350874946d4f3c91faaf64cbdc4a5d1ab8002f473d5c3fcedcd197989cf0390f9badd3c04678706"
+}
